@@ -1,2 +1,3 @@
-# Multi-Page-Build
-Assignment.
+# Multi-Page-Build Final Project README
+
+This website is a collection full of images, information, and discussions about older games that were only sold as physical copies, or primarily sold as digital copies, in an attempt to sway more people away from the fully-digital age of gaming. We have a home page with guidance, an about page with lots of information, a top ten list of my personal favorite older physical games, a gallery full of concept art, screenshots, and more, complete with a contact form where you can get in touch with us for assistance getting your hands on your personal favorite physical game titles! This site is for anyone with a gaming interest, but is most valuable to people who have a love for old games, for people trying to get their hands on a beloved old game, or for the younger generation who have lived almost fully-digital lives in terms of gaming!
